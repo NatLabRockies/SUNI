@@ -1,6 +1,6 @@
 {
     "InputFile": "NREL_Tutorial.csv",
-    "OutputFile": "NREL_Tutorial_uncert1.csv",
+    "OutputFile": "NREL_Tutorial_uncert.csv",
     "SERIQCpath": ".",
     "StationID": "NRELSR",
     "Interval": 1,

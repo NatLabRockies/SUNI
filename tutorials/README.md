@@ -10,19 +10,19 @@ SUNI expects three inputs:
 2. A solar irradiance CSV containing date/time and irradiance values
 3. A SERI QC station file (`.qc0`)
 
-See `tutorials/sample_config.json` for the expected configuration schema.
+See `Tutorial.json` for the expected configuration schema.
 
 ### CLI Workflow
 Use the provided example files:
 
-- Configuration: `tutorials/sample_config.json`
-- Input data: `tutorials/SRRL2004_01_testing.csv`
-- SERI QC file: `tutorials/s_NRELSR.qc0`
+- Configuration: `Tutorial.json`
+- Input data: `NREL_Tutorial.csv`
+- SERI QC file: `s_NRELSR.qc0`
 
 Run SUNI with:
 
 ```bash
-suni tutorials/sample_config.json
+suni Tutorial.json
 ```
 
 The run creates:
@@ -32,9 +32,9 @@ The run creates:
 
 ### GUI Workflow
 
-The following walkthrough uses the example files in `tutorials/` and mirrors the GUI flow shown in `tutorials/screenshots/`.
+Please walk through the User Manual that describes how to run SUNI GUI with the example files in `tutorials/`.
 
-1. Launch SUNI and open a configuration file.
+<!-- 1. Launch SUNI and open a configuration file.
 	- In the application menu, select File -> Open Configuration.
 	- Choose `tutorials/sample_config.json`.
 
@@ -72,5 +72,5 @@ The following walkthrough uses the example files in `tutorials/` and mirrors the
 	- A report dialog appears when processing completes.
 	- The output CSV and report text file are written to the configured output location.
 
-	![Report](screenshots/report.png)
+	![Report](screenshots/report.png) -->
 
